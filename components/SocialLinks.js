@@ -1,12 +1,4 @@
-import { Facebook, Instagram, Linkedin, Twitter } from "lucide-react";
-
-function TikTokIcon({ size = 18 }) {
-  return (
-    <svg width={size} height={size} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M16.6 5.82a4.85 4.85 0 0 0 2.84 1.02v3.02a7.8 7.8 0 0 1-2.84-.55v5.82a6.13 6.13 0 1 1-5.28-6.08v3.1a3.1 3.1 0 1 0 2.25 2.98V2h3.03v3.82Z" />
-    </svg>
-  );
-}
+import { Instagram, Twitter } from "lucide-react";
 
 function WhatsAppIcon({ size = 18 }) {
   return (
@@ -18,10 +10,7 @@ function WhatsAppIcon({ size = 18 }) {
 
 export const socialLinks = [
   { label: "Instagram", href: "https://www.instagram.com/skylarkgeneralsolutions", icon: Instagram },
-  { label: "Facebook", href: "https://www.facebook.com/", icon: Facebook },
-  { label: "LinkedIn", href: "https://www.linkedin.com/", icon: Linkedin },
   { label: "X / Twitter", href: "https://x.com/skylarkgsl", icon: Twitter },
-  { label: "TikTok", href: "https://www.tiktok.com/", icon: TikTokIcon },
   { label: "WhatsApp", href: "https://wa.me/2348125318323", icon: WhatsAppIcon },
 ];
 
