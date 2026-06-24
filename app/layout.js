@@ -1,10 +1,6 @@
-import { DM_Sans, Manrope } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import "./globals.css";
-
-const bodyFont = DM_Sans({ subsets: ["latin"], variable: "--font-body", display: "swap" });
-const displayFont = Manrope({ subsets: ["latin"], variable: "--font-display", display: "swap" });
 
 export const metadata = {
   metadataBase: new URL("https://skylarksolutions.com"),
@@ -17,7 +13,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body className={`${bodyFont.variable} ${displayFont.variable} font-sans`}>
+      <body className="font-sans">
         <Header />
         <main>{children}</main>
         <Footer />
