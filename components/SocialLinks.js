@@ -17,12 +17,12 @@ function WhatsAppIcon({ size = 18 }) {
 }
 
 export const socialLinks = [
-  { label: "Instagram", href: "https://www.instagram.com/", icon: Instagram },
+  { label: "Instagram", href: "https://www.instagram.com/skylarkgeneralsolutions", icon: Instagram },
   { label: "Facebook", href: "https://www.facebook.com/", icon: Facebook },
   { label: "LinkedIn", href: "https://www.linkedin.com/", icon: Linkedin },
-  { label: "X / Twitter", href: "https://x.com/", icon: Twitter },
+  { label: "X / Twitter", href: "https://x.com/skylarkgsl", icon: Twitter },
   { label: "TikTok", href: "https://www.tiktok.com/", icon: TikTokIcon },
-  { label: "WhatsApp", href: "https://wa.me/2349078571991", icon: WhatsAppIcon },
+  { label: "WhatsApp", href: "https://wa.me/2348125318323", icon: WhatsAppIcon },
 ];
 
 export default function SocialLinks({ size = "md", className = "", showLabels = false }) {

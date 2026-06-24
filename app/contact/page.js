@@ -4,7 +4,7 @@ import SocialLinks from "@/components/SocialLinks";
 
 export const metadata = { title: "Contact Us", description: "Contact Skylark General Solutions by phone, WhatsApp, email, or social media." };
 
-const contacts = [[Phone,"Phone Number","09078571991","tel:+2349078571991"],[MessageCircle,"WhatsApp","09078571991","https://wa.me/2349078571991"],[Mail,"Email Address","hello@skylarksolutions.com","mailto:hello@skylarksolutions.com"],[MapPin,"Office","Kano, Nigeria","#"]];
+const contacts = [[Phone,"Phone Number","09078571991","tel:+2349078571991"],[MessageCircle,"WhatsApp","08125318323","https://wa.me/2348125318323"],[Mail,"Email Address","hello@skylarksolutions.com","mailto:hello@skylarksolutions.com"],[MapPin,"Office","Kano, Nigeria","#"]];
 
 export default function ContactPage() {
   return <><PageHero eyebrow="Contact us" title="Let’s turn your next move into" accent="real progress." description="Reach out with a question, a brief, or simply an idea. Our team is ready to listen and help you find the right way forward."/>
