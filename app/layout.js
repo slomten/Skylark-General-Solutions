@@ -5,8 +5,8 @@ import "./globals.css";
 export const metadata = {
   metadataBase: new URL("https://skylarksolutions.com"),
   title: { default: "Skylark General Solutions", template: "%s | Skylark General Solutions" },
-  description: "Professional solutions in telecommunications, trade, agriculture, logistics, travel, and digital assets.",
-  keywords: ["Skylark General Solutions", "telecommunications", "international trade", "agriculture", "logistics", "travel agency", "digital assets", "Nigeria"],
+  description: "Skylark General Solutions provides phones and gadgets, internet connectivity, IT support, and agricultural services in Nigeria.",
+  keywords: ["Skylark General Solutions", "phones and gadgets", "Starlink internet", "WiFi installation", "IT services", "agriculture", "Kano", "Nigeria"],
   openGraph: { title: "Skylark General Solutions", description: "Innovative solutions across multiple industries.", type: "website", locale: "en_NG" },
 };
 
